@@ -8,6 +8,10 @@ for fixes. See "Releases" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - **Fixed: in the 3D picture dialog the side-view label is no longer cut off** on narrow screens,
   and on touch screens every button in the dialog is at least 44 px high.
+- **Fixed: _Replace my comparisons_ loses nothing when it fails.** The old comparisons are deleted only
+  once everything in the file is there, pictures included; before, they went first. A file that cannot
+  be added completely is taken back, as far as the connection allows.
+- **Fixed: a backup says when pictures are missing** instead of leaving them out without a word.
 - **Fixed: signing out says when it did not work,** such as without a connection, and a session that
   ended leaves no copy of the comparisons in the browser.
 - **A CSV file never runs text as a formula:** such text gets a leading `'`, which an import here takes
