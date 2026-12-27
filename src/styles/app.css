@@ -7308,11 +7308,12 @@ table.compare.duel {
   .pview .btn {
     min-height: 44px;
   }
-  .pview-handle {
-    /* border-box: 44 px is the rendered size, border included. */
-    width: 44px;
-    height: 44px;
-    margin: -22px 0 0 -22px;
+  /* The dot stays 28 px so it does not hide the corner; only the touch area
+     grows, to 44 px (28 px dot, border included, plus 11 px each side). */
+  .pview-handle::before {
+    content: '';
+    position: absolute;
+    inset: -11px;
   }
 }
 .pview-frame.other .pview-frame-label {
