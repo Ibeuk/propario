@@ -1053,7 +1053,7 @@ export const en = {
     views: { front: 'Front', side: 'Side', back: 'Back' },
     none: 'None of these',
     hint: 'Frame the product: drag across it, or tap two opposite corners. Shown to scale next to the others.',
-    hintDrawing: 'The front and side view are found in the drawing; they give the form and the lines in 3D. If a frame is off, choose it and draw it again.',
+    hintDrawing: 'Front and side views are found in the drawing for the 3D shape. If a frame is off, select it and redraw.',
     frameWhich: 'Frame',
     frames: { front: 'Front view', side: 'Side view' },
     finding: 'Looking for the views …',
@@ -1061,7 +1061,7 @@ export const en = {
     frameMissing: (f: string) => `No ${f.toLowerCase()} found – draw a frame round it if it is there.`,
     area: 'Part of the picture',
     areaLabel: (x: string, y: string, w: string, h: string) =>
-      `Part of the picture: from the left ${x}, from the top ${y}, ${w} wide, ${h} high. Arrow keys move it, with Shift they change its size.`,
+      `Part: left ${x}, top ${y}, ${w} wide, ${h} high. Arrows move it; Shift resizes.`,
     secondCorner: 'Now tap the opposite corner.',
     drawn: 'Part drawn by hand.',
     automatic: 'Part found automatically.',
