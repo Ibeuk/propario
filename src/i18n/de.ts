@@ -1058,16 +1058,14 @@ export const de: Messages = {
     views: { front: 'Vorne', side: 'Seite', back: 'Hinten' },
     none: 'Nichts davon',
     hint: 'Rahme das Produkt ein: darüber ziehen oder zwei gegenüberliegende Ecken antippen. Es erscheint maßstabsgetreu neben den anderen.',
-    hintDrawing:
-      'Vorder- und Seitenansicht werden in der Zeichnung gesucht; sie geben die Form und die Linien in 3D. Passt ein Rahmen nicht, wähl ihn und zieh ihn neu.',
+    hintDrawing: 'Vorder- und Seitenansicht werden für die 3D-Form gesucht. Passt ein Rahmen nicht, wähl ihn und zieh ihn neu.',
     frameWhich: 'Rahmen',
     frames: { front: 'Vorderansicht', side: 'Seitenansicht' },
     finding: 'Ansichten werden gesucht …',
     frameSet: (f) => `${f} gefunden – zum Neusetzen darüber ziehen.`,
     frameMissing: (f) => `Keine ${f} gefunden – zieh einen Rahmen um sie, falls sie da ist.`,
     area: 'Bildausschnitt',
-    areaLabel: (x, y, w, h) =>
-      `Bildausschnitt: von links ${x}, von oben ${y}, ${w} breit, ${h} hoch. Pfeiltasten verschieben ihn, mit Umschalt ändern sie die Größe.`,
+    areaLabel: (x, y, w, h) => `Ausschnitt: links ${x}, oben ${y}, ${w} breit, ${h} hoch. Pfeile verschieben, Umschalt ändert die Größe.`,
     secondCorner: 'Jetzt die gegenüberliegende Ecke antippen.',
     drawn: 'Ausschnitt von Hand gesetzt.',
     automatic: 'Ausschnitt automatisch gefunden.',
