@@ -39,8 +39,6 @@ const KNOWN_LONG = new Set([
   'importer.intro',
   'merge.intro',
   'pageUpdate.duplicateText',
-  'pictureView.areaLabel',
-  'pictureView.hintDrawing',
 ])
 
 /** Every text with its key; a function is asked with 2 for each argument (plurals are longer). */
