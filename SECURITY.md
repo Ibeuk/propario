@@ -159,8 +159,14 @@ runtime image contains only the server's one dependency.
   wait for a person.
 - Every commit is scanned by gitleaks and a repository policy (no databases, workbooks, exports,
   personal terms); CI repeats the scan and the path rules on every tracked file, checks the npm
-  registry's signature on every package, and runs the full test suite. CodeQL findings of high
+  registry's signature on every package, and runs the full test suite. A pull request that adds a
+  package with a known weakness of high severity fails, development tools included. CodeQL
+  (`.github/workflows/codeql.yml`) scans every pull request, those from forks too; findings of high
   severity or above block a merge.
+- The files that matter most for security are listed in `.github/CODEOWNERS`. Except for
+  Dependabot's updates, with their own rules above, only the maintainer changes them, after a
+  separate security review. A check on every pull request refuses others and asks for the review's
+  result (`.github/workflows/security-files.yml`); it cannot tell how good the review was.
 - Each released image carries a signed provenance attestation (Sigstore, via GitHub): which
   workflow built it, from which commit. `gh attestation verify` checks it
   ([docs/self-hosting.md](docs/self-hosting.md)).

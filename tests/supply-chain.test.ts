@@ -35,11 +35,24 @@ describe('supply chain', () => {
     const ci = read('.github/workflows/ci.yml')
     expect(ci).toMatch(/npm audit --omit=dev --audit-level=high/)
     expect(ci).toMatch(/npm audit signatures/)
+    // Exactly these lines: no other condition, no warn-only.
+    expect(ci).toMatch(
+      /dependency-review-action@.*\n +if: github\.event_name == 'pull_request'\n +with:\n +fail-on-severity: high\n +fail-on-scopes: runtime, development\n +- /,
+    )
     expect(ci).toMatch(/gitleaks\/gitleaks-action@/)
     expect(ci).toMatch(/scripts\/check-repo-policy.sh --tree/)
     // CI runs code from pull requests: it may only read.
     expect(ci).not.toMatch(/:\s*write/)
     expect(read('.pre-commit-config.yaml')).toMatch(/id: gitleaks/)
+  })
+
+  it('scans every pull request with CodeQL, from forks and Dependabot too, and runs none of its code', () => {
+    const flow = read('.github/workflows/codeql.yml')
+    // The rule for main waits for this result: a filter or a condition would block those it skips.
+    expect(flow).toMatch(/^  pull_request:\n  schedule:$/m)
+    expect(flow).not.toMatch(/^\s*(- )?(if|paths|paths-ignore|continue-on-error|upload|run):|pull_request_target/m)
+    expect(flow).toContain('language: [actions, javascript-typescript]')
+    expect(flow.match(/\w+(-\w+)*: write/g)).toEqual(['security-events: write'])
   })
 
   it('lets Dependabot watch dependencies, Actions and the base image, each a week after release', () => {

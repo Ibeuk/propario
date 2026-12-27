@@ -140,14 +140,15 @@ backups and updates, read [Self-hosting](docs/self-hosting.md).
 
 ## Documentation
 
-| For                       | Read                                                                                      |
-| ------------------------- | ----------------------------------------------------------------------------------------- |
-| Using Propario            | [User guide](docs/user-guide.md)                                                          |
-| Running your own instance | [Self-hosting](docs/self-hosting.md)                                                      |
-| How tables are imported   | [Excel and table import](docs/excel-import.md)                                            |
-| Security and privacy      | [SECURITY.md](SECURITY.md)                                                                |
-| Working on the code       | [CONTRIBUTING.md](CONTRIBUTING.md) · [Design guide](docs/brand.md)                        |
-| What changed              | [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/schlatter/propario/releases) |
+| For                       | Read                                                                                                                           |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Using Propario            | [User guide](docs/user-guide.md)                                                                                               |
+| Running your own instance | [Self-hosting](docs/self-hosting.md)                                                                                           |
+| How tables are imported   | [Excel and table import](docs/excel-import.md)                                                                                 |
+| Security and privacy      | [SECURITY.md](SECURITY.md)                                                                                                     |
+| Working on the code       | [CONTRIBUTING.md](CONTRIBUTING.md) · [Design guide](docs/brand.md)                                                             |
+| What comes next           | [Board](https://github.com/users/schlatter/projects/1) · [Good first issues](https://github.com/schlatter/propario/contribute) |
+| What changed              | [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/schlatter/propario/releases)                                      |
 
 ## Status and contributing
 
@@ -155,9 +156,8 @@ Early and in daily use: Propario was built for a household comparing purchases t
 grows from real use. Versions follow [Semantic Versioning](https://semver.org); while it is
 0.x, read the [changelog](CHANGELOG.md) before updating.
 
-Ideas, questions and feedback are welcome in
-[Discussions](https://github.com/schlatter/propario/discussions), bugs in
-[Issues](https://github.com/schlatter/propario/issues). Before writing code, read
+Ideas and bugs are welcome as [Issues](https://github.com/schlatter/propario/issues), questions and
+feedback in [Discussions](https://github.com/schlatter/propario/discussions). Before writing code, read
 [CONTRIBUTING.md](CONTRIBUTING.md), because Propario is small on purpose. Report vulnerabilities
 privately, as described in [SECURITY.md](SECURITY.md).
 
