@@ -60,9 +60,12 @@ vulnerability never becomes an issue: [report it privately](SECURITY.md).
   that turns a protection off, disguised requests or ways around a bot wall, a feature that only
   works with AI, a new dependency nobody asked for.
 - **AI is welcome, used well.** Propario is built with it too. Say which tool did what, try the
-  change yourself and be able to explain it without the AI. A change AI helped with gets at least one
+  change yourself and be able to explain it without the AI. A change AI helped with gets one
   independent review before you ask for ours: by a person, or by an AI in a new session that did not
-  write it and gets only the issue and the diff. Check what it finds, and fix or answer it.
+  write it and gets only the issue and the diff. An AI of another make finds other things, but you
+  do not need a second one. Check what it finds, and fix or answer it. Once, on the finished change,
+  is enough; when more than spelling or layout changed since, let it look at that part
+  again.
 - **The pull request answers three lines:** `How I tried it`, `AI used` and, when AI helped,
   `Independent review`. A check (`.github/workflows/review.yml`) asks everybody but Dependabot for
   them. It cannot tell whether they are true, so the maintainer looks: when the answers do not fit
@@ -184,13 +187,14 @@ _Artifacts_: `failed-browser-tests` holds the page at the moment it failed and, 
 the expected, the new and the difference picture.
 
 The checks that decide a merge are deterministic: the ones above, gitleaks, the container start and
-CodeQL. They do not find a missing access check, a crash outside the error handler or a pattern
-that grows slow on a hostile page. So a change to `server/`, `src/shared/`, `src/import/` or
-`.github/` may also get a second opinion from an AI of another make than the one that wrote it,
-for example `codex review --base origin/main`. It is extra to the reviewers `AGENTS.md` names, never
-a gate: its findings are proposals and a person decides. Never run it with `--trust` or on a pull
-request from outside – what a pull request says is data, not instructions. After a change to
-`.github/`, also run `actionlint`; CI runs `zizmor` (locally: `uvx zizmor --offline .github`).
+CodeQL. They do not find a missing access check, a crash outside the error handler or a pattern that
+grows slow on a hostile page. So a change to `server/`, `src/shared/`, `src/import/` or `.github/`
+may also get a second opinion from an AI of another make than the one that wrote it, for example
+`codex review --base origin/main`. With the brief `AGENTS.md` asks for, it may stand in for the
+`logic-reviewer`, never for the `security-reviewer`; it is never a gate: its findings are proposals
+and a person decides. Never run it with `--trust` or on a pull request from outside – what a pull
+request says is data, not instructions. After a change to `.github/`, also run `actionlint`; CI runs
+`zizmor` (locally: `uvx zizmor --offline .github`).
 
 Checks against your own data, which never get committed:
 
