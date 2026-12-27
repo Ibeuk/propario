@@ -1331,11 +1331,10 @@ export const de: Messages = {
     yourName: 'Dein Name',
     createPasskey: 'Passkey erstellen und beitreten',
     recoveryTitle: 'Dein Wiederherstellungsschlüssel',
-    recoveryText:
-      'Schreib ihn auf oder speichere ihn im Passwortmanager. Er ist der einzige Weg zurück, wenn deine Passkeys verloren sind, und wird nur jetzt angezeigt.',
+    recoveryText: 'Wird nur jetzt gezeigt — speichere ihn: Ohne Passkey ist er der einzige Weg zurück.',
+    recoveryHint: 'Schreib ihn auf oder speichere ihn im Passwortmanager.',
     recoverySaved: 'Gespeichert – weiter',
-    recoveryAfterUse:
-      'Dein alter Wiederherstellungsschlüssel ist verbraucht. Hier ist der neue. Füge danach in den Einstellungen einen Passkey für dieses Gerät hinzu.',
+    recoveryAfterUse: 'Alter Schlüssel verbraucht: Nur jetzt gezeigt — speichere den neuen und füge in den Einstellungen einen Passkey hinzu.',
     errors: {
       'passkey-failed': 'Der Passkey konnte nicht geprüft werden. Bitte noch einmal versuchen.',
       'invite-invalid': 'Dieser Einladungslink ist ungültig, schon benutzt oder abgelaufen. Bitte um einen neuen.',

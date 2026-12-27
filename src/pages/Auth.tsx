@@ -5,6 +5,7 @@ import { useI18n } from '../i18n'
 import { Field } from '../ui/inputs'
 import { Overview } from './Overview'
 import { register, signInWithPasskey, signInWithRecoveryKey, useSession } from '../session'
+import { InfoTip } from '../ui/InfoTip'
 import { PageHeading } from '../ui/PageHeading'
 
 /** Turns a failed ceremony into a sentence. */
@@ -46,7 +47,9 @@ export function RecoveryKeyNotice({ recoveryKey, text, onDone }: { recoveryKey: 
   const { m } = useI18n()
   return (
     <div className="stack">
-      <p>{text}</p>
+      <p className="recovery-text">
+        {text} <InfoTip text={m.auth.recoveryHint} />
+      </p>
       <output className="recovery-key" aria-label={m.auth.recoveryTitle}>
         {recoveryKey}
       </output>

@@ -1322,9 +1322,10 @@ export const en = {
     yourName: 'Your name',
     createPasskey: 'Create passkey and join',
     recoveryTitle: 'Your recovery key',
-    recoveryText: 'Write it down or store it in your password manager. It is the only way back in if your passkeys are lost, and it is shown only now.',
+    recoveryText: 'Shown only now — save it: without a passkey, it is the only way back in.',
+    recoveryHint: 'Write it down or store it in your password manager.',
     recoverySaved: 'I have saved it – continue',
-    recoveryAfterUse: 'Your old recovery key is used up. Here is the new one. Then add a passkey for this device in Settings.',
+    recoveryAfterUse: 'Old key used up — save the new one, shown only now, then add a passkey for this device in Settings.',
     errors: {
       'passkey-failed': 'The passkey could not be verified. Please try again.',
       'invite-invalid': 'This invitation link is invalid, used or expired. Ask for a new one.',

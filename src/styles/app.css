@@ -2724,6 +2724,10 @@ table.map {
   color: var(--fail);
   font-weight: 600;
 }
+/* The ⓘ text hangs from this paragraph (see .info-tip). */
+.recovery-text {
+  position: relative;
+}
 .recovery-key {
   display: block;
   padding: 16px 16px;
