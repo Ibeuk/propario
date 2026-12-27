@@ -211,7 +211,7 @@ test('a visitor sees what Propario does and tries the demo, which never talks to
   await page.mouse.move(area.x + area.width * (320 / 640), area.y + area.height * (250 / 480), { steps: 4 })
   await page.mouse.move(area.x + area.width * (490 / 640), area.y + area.height * (340 / 480), { steps: 4 })
   await page.mouse.up()
-  await expect(pic).toHaveAccessibleName(/from the left 23 %, from the top 31 %, 53 % wide, 40 % high/)
+  await expect(pic).toHaveAccessibleName(/left 23 %, top 31 %, 53 % wide, 40 % high/)
   await accessible(page, 'picture for 3D')
   await page.getByRole('button', { name: 'Save', exact: true }).click()
   await expect(page.locator('.pimg-slide .pimg-view')).toHaveText('Dimension drawing')

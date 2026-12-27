@@ -1060,8 +1060,7 @@ export const en = {
     frameSet: (f: string) => `${f} found – drag to set it anew.`,
     frameMissing: (f: string) => `No ${f.toLowerCase()} found – draw a frame round it if it is there.`,
     area: 'Part of the picture',
-    areaLabel: (x: string, y: string, w: string, h: string) =>
-      `Part: left ${x}, top ${y}, ${w} wide, ${h} high. Arrows move it; Shift resizes.`,
+    areaLabel: (x: string, y: string, w: string, h: string) => `Part: left ${x}, top ${y}, ${w} wide, ${h} high. Arrows move it; Shift resizes.`,
     secondCorner: 'Now tap the opposite corner.',
     drawn: 'Part drawn by hand.',
     automatic: 'Part found automatically.',
