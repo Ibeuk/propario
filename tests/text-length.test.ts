@@ -28,8 +28,6 @@ const KNOWN_LONG = new Set([
   'backup.intro',
   'backup.legacyText',
   'backup.replaceConfirmText',
-  'debug.privacy',
-  'debug.text',
   'filter.builtIn',
   'filter.helpSyntax',
   'firstSteps.goalPlaceholder',

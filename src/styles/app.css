@@ -6255,6 +6255,10 @@ button.info-tip:hover .tip-text {
   top: 100%;
   height: 8px;
 }
+/* A text or title with its ⓘ inside: the ⓘ's text hangs from it. */
+:is(p, h2, h3):has(> .info-tip) {
+  position: relative;
+}
 /* A title with its ⓘ beside it, outside the title's name; the ⓘ's text hangs from this row. */
 .title-row {
   position: relative;

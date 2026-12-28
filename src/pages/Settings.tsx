@@ -11,6 +11,7 @@ import { AiSection } from './AiSettings'
 import { useMe } from '../session'
 import { isDemo } from '../demo'
 import { BookmarkSection } from '../ui/Bookmark'
+import { InfoTip } from '../ui/InfoTip'
 import { PageHeading } from '../ui/PageHeading'
 
 export function SettingsPage() {
@@ -129,7 +130,9 @@ function Troubleshooting() {
   return (
     <section className="panel stack" aria-labelledby="troubleshooting">
       <h2 id="troubleshooting">{m.debug.title}</h2>
-      <p className="muted">{m.debug.text}</p>
+      <p className="muted">
+        {m.debug.text} <InfoTip text={m.debug.textHint} />
+      </p>
       <label className="check">
         <input
           type="checkbox"
@@ -148,7 +151,9 @@ function Troubleshooting() {
           <Glyph name="download" /> {m.debug.download}
         </button>
       </div>
-      <p className="muted small">{m.debug.privacy}</p>
+      <p className="muted small">
+        {m.debug.privacy} <InfoTip text={m.debug.privacyHint} />
+      </p>
     </section>
   )
 }

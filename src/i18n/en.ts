@@ -708,11 +708,13 @@ export const en = {
   },
   debug: {
     title: 'Troubleshooting',
-    text: 'When something does not work on this device: switch on the detailed log, use Propario until it happens, then download the support package and pass it on.',
+    text: 'Something not working? Switch on the detailed log, use Propario until it happens, then download the support package.',
+    textHint: 'Pass the package on to whoever is helping you, so they can see what went wrong on this device.',
     log: 'Detailed log on this device',
     entries: (n: number) => `${n} entries logged so far (the last 400 are kept, also across updates).`,
     download: 'Download support package',
-    privacy: 'The package holds technical details only – version, device, app files, storage, requests and errors – no contents of your comparisons.',
+    privacy: 'The package holds technical details only – no contents of your comparisons.',
+    privacyHint: 'Version, device, app files, storage and number of records; with the log on, also requests, errors and internal IDs.',
   },
   sync: {
     saving: 'Saving …',

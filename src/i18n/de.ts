@@ -710,11 +710,13 @@ export const de: Messages = {
   },
   debug: {
     title: 'Fehlersuche',
-    text: 'Wenn auf diesem Gerät etwas nicht funktioniert: das ausführliche Protokoll einschalten, Propario benutzen, bis es passiert, dann das Support-Paket herunterladen und weitergeben.',
+    text: 'Fehler? Ausführliches Protokoll einschalten, Propario nutzen, bis er auftritt, dann Support-Paket herunterladen.',
+    textHint: 'Gib das Paket an die Person weiter, die dir hilft, damit sie sehen kann, was auf diesem Gerät schiefging.',
     log: 'Ausführliches Protokoll auf diesem Gerät',
     entries: (n) => `${n} Einträge bisher (die letzten 400 bleiben erhalten, auch über Updates hinweg).`,
     download: 'Support-Paket herunterladen',
-    privacy: 'Das Paket enthält nur Technisches – Version, Gerät, Programmdateien, Speicher, Anfragen und Fehler –, keine Inhalte deiner Vergleiche.',
+    privacy: 'Das Paket enthält nur Technisches – keine Inhalte deiner Vergleiche.',
+    privacyHint: 'Version, Gerät, Programmdateien, Speicher und Anzahl der Einträge; mit Protokoll auch Anfragen, Fehler und interne IDs.',
   },
   sync: {
     saving: 'Wird gespeichert …',
