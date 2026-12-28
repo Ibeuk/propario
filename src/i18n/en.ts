@@ -1330,6 +1330,7 @@ export const en = {
     yourName: 'Your name',
     createPasskey: 'Create passkey and join',
     recoveryTitle: 'Your recovery key',
+    copyRecoveryKey: 'Copy key',
     recoveryText: 'Shown only once. It is the only way back in if you lose your passkeys.',
     recoveryHint: 'Write it down or store it in your password manager.',
     recoverySaved: 'I have saved it – continue',

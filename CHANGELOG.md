@@ -6,6 +6,7 @@ for fixes. See "Releases" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Unreleased
 
+- **Fixed: the recovery-key card fits a phone in German, and its button says _Copy key_.**
 - **The recovery-key texts are shorter:** one short sentence each in English and German, with
   where to keep the key behind the ⓘ.
 
