@@ -6,6 +6,8 @@ for fixes. See "Releases" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Unreleased
 
+- **Fixed: the ⓘ in the Fields table header shows its text again,** below the header, on a phone
+  and on the desktop.
 - **Fixed: a shop page with several products no longer gives one's name with another's price.**
   Name, price, GTIN and sizes come from the product the page is about. When that is not clear, the
   price stays empty. Prices saved earlier stay as they are.
