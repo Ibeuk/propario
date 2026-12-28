@@ -8311,6 +8311,7 @@ dialog .title-row .tip-text::before {
 .grid thead .tip-text::before {
   top: auto;
   bottom: 100%;
+  height: 16px;
 }
 .page-head .info-tip {
   align-self: center;
