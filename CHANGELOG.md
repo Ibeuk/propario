@@ -6,6 +6,9 @@ for fixes. See "Releases" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Unreleased
 
+- **The recovery-key texts are shorter:** one short sentence each in English and German, with
+  where to keep the key behind the ⓘ.
+
 ## 0.40.2 — 2026-12-28
 
 - **Security: a new passkey or recovery key needs a passkey you already have.** Being signed in is no
