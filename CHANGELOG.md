@@ -6,6 +6,9 @@ for fixes. See "Releases" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Unreleased
 
+- **Fixed: _Update details_ no longer replaces the cheapest offer's price** with the linked shop
+  page's price. While an offer has a price, the product keeps that offer's total, its date and its
+  shop; everything else is still filled in.
 - **Fixed: the ⓘ in the Fields table header shows its text again,** below the header, on a phone
   and on the desktop.
 - **Fixed: a shop page with several products no longer gives one's name with another's price.**
