@@ -79,6 +79,9 @@ switch turns a protection off, development included.
 ### Access
 
 - Passkeys only, with user verification (biometrics or device PIN). One-time recovery key.
+- A session alone cannot create a new passkey or recovery key: a passkey of the account confirms
+  each one. Only a session started with the recovery key may add one passkey without, within 15
+  minutes.
 - New accounts only through the one-time setup link (first account, printed to the server log)
   or an administrator's single-use invitation. An invitation may take one comparison along (to
   view or edit): only its owner can create such a link, whoever redeems it first gets that access,
@@ -122,10 +125,14 @@ switch turns a protection off, development included.
   led to, only when that is a product on one of Amazon's own shops (`behindShortLink`); the
   short link stays among the product's further links, so it is recognised again.
 - The _Add to Propario_ bookmark (`src/page-reader.js`) runs in the person's browser on the shop
-  page they opened. It takes the parts describing the product (product metadata and structured
-  data without reviews, authors or orders; data-sheet rows outside header, side bars and pop-ups
-  and never ones with input fields; dimensions named in the product's text; lines of the page's
-  text that begin with a label for size, weight, material or colour and a colon or number,
+  page they opened. It takes the parts describing its products, each kept apart (product metadata
+  and structured data without reviews, authors or orders; of up to 20 parts marked as a product,
+  outside header, side bars and pop-ups, the marked name, brand, numbers, prices, sizes, colour,
+  material, description and picture address – texts only as shown, a name also from a header inside
+  the product – and of their addresses the page's own, of any other only that it is another;
+  data-sheet rows outside header, side bars and pop-ups and never ones with input fields;
+  dimensions named in the product's text; lines of the page's text that begin with a label for
+  size, weight, material or colour and a colon or number,
   outside the same parts and, as far as the page marks them, reviews and other products), the
   page's title and
   its address – as when a link is pasted, only tracking parameters and a password are removed

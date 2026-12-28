@@ -6,6 +6,26 @@ for fixes. See "Releases" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Unreleased
 
+- **Fixed: a shop page with several products no longer gives one's name with another's price.**
+  Name, price, GTIN and sizes come from the product the page is about. When that is not clear, the
+  price stays empty. Prices saved earlier stay as they are.
+- **Set up the _Add to Propario_ bookmark again** (_Settings_): the one you have cannot always tell a
+  page's products apart, so a price may be missing. Propario says so when you use it.
+- **More prices are read from shop pages:** such as `999.000000`, `1.299,00 €`, and those in an offer's
+  price specification. List prices, prices per litre and member prices are left out there.
+- **The troubleshooting texts are shorter:** one short text each in English and German, with
+  the details behind the ⓘ.
+- **Fixed: the recovery-key card fits a phone in German, and its button says _Copy key_.**
+- **The recovery-key texts are shorter:** one short sentence each in English and German, with
+  where to keep the key behind the ⓘ.
+
+## 0.40.2 — 2026-12-28
+
+- **Security: a new passkey or recovery key needs a passkey you already have.** Being signed in is no
+  longer enough. Right after signing in with the recovery key, you can add one passkey without this, for
+  15 minutes.
+- **Fixed: in German, the question before a new recovery key shows _Abbrechen_ on a phone again.**
+
 ## 0.40.1 — 2026-12-28
 
 - **Security: what people write into a shared comparison is checked more strictly.** Once a

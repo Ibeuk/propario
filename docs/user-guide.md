@@ -29,8 +29,9 @@ Propario has no passwords. You sign in with a **passkey** – your fingerprint, 
    it is the only way back in if all your passkeys are lost.
 
 On another device, sign in with the passkey from your phone, or add a passkey for that device
-under _Settings → Passkeys_. Lost your passkeys? Choose **Lost your passkey? Use your recovery
-key** on the sign-in page; the used key is replaced by a new one.
+under _Settings → Passkeys_; a passkey you already have confirms the new one. Lost your passkeys? Choose **Lost your passkey? Use your recovery
+key** on the sign-in page; the used key is replaced by a new one. Then add a passkey in Settings
+within 15 minutes. If that no longer works, sign in with the new recovery key once more.
 
 ## Comparisons
 
@@ -389,6 +390,10 @@ or shows it a captcha. Get it under **Settings → Add from any shop page**:
 - **Phone:** select **Copy bookmark address**, save any page as a bookmark, edit it, name it _Add to Propario_ and
   paste what you copied as its address. On a product page, type the name into the address bar and
   tap the bookmark. Not every phone browser runs such bookmarks.
+
+A page often shows more than one product. Propario takes name, price and sizes from the one the
+page is about; when that is not clear, the price stays empty. A bookmark saved with version 0.40.2
+or earlier cannot tell them apart on every page: Propario says so and offers to set it up again.
 
 While a product's picture and price are missing, its details show these steps in the picture's
 place, with **Set up the bookmark**. On a product page, click the bookmark and pick the product it

@@ -1073,6 +1073,7 @@ dialog::backdrop {
 }
 .dialog-actions {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px;
   margin-top: 4px;
@@ -2724,6 +2725,10 @@ table.map {
   color: var(--fail);
   font-weight: 600;
 }
+/* The ⓘ text hangs from this paragraph (see .info-tip). */
+.recovery-text {
+  position: relative;
+}
 .recovery-key {
   display: block;
   padding: 16px 16px;
@@ -2768,9 +2773,14 @@ table.map {
   font-size: 12px;
   font-weight: 600;
 }
-.panel h3 {
+.panel h3,
+.panel .title-row:has(> h3) {
   margin: 12px 0 0;
   font-size: 16px;
+}
+/* The room above belongs to the row, so the ⓘ stands level with the words. */
+.panel .title-row > h3 {
+  margin: 0;
 }
 .share-invite {
   padding-top: 12px;
@@ -3748,6 +3758,13 @@ main.project-page {
   flex-direction: column;
   gap: 2px;
   margin: 8px 0 20px;
+}
+/* An older bookmark: said quietly, the comparison to choose stays the main thing. */
+.share-renew {
+  margin: 0 0 12px;
+}
+.share-renew p {
+  margin: 0;
 }
 .share-choose {
   font-size: 16px;
@@ -6244,6 +6261,10 @@ button.info-tip:hover .tip-text {
   right: 0;
   top: 100%;
   height: 8px;
+}
+/* A text or title with its ⓘ inside: the ⓘ's text hangs from it. */
+:is(p, h2, h3):has(> .info-tip) {
+  position: relative;
 }
 /* A title with its ⓘ beside it, outside the title's name; the ⓘ's text hangs from this row. */
 .title-row {
