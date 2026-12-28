@@ -714,7 +714,7 @@ export const en = {
     entries: (n: number) => `${n} entries logged so far (the last 400 are kept, also across updates).`,
     download: 'Download support package',
     privacy: 'The package holds technical details only – no contents of your comparisons.',
-    privacyHint: 'Version, device, app files, storage, requests and errors. Nothing from your comparisons is in it.',
+    privacyHint: 'Version, device, app files, storage and number of records; with the log on, also requests, errors and internal IDs.',
   },
   sync: {
     saving: 'Saving …',
