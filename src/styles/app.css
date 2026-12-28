@@ -8300,6 +8300,19 @@ dialog .title-row .tip-text::before {
   top: auto;
   bottom: 100%;
 }
+/* A table header ⓘ opens below the header, where the table frame cannot cut it off. */
+.grid thead th:has(.info-tip) {
+  overflow: visible;
+}
+.grid thead .tip-text {
+  bottom: auto;
+  top: calc(100% + 6px);
+}
+.grid thead .tip-text::before {
+  top: auto;
+  bottom: 100%;
+  height: 16px;
+}
 .page-head .info-tip {
   align-self: center;
 }
