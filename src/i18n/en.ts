@@ -1316,6 +1316,7 @@ export const en = {
     backToPasskey: 'Back to passkey sign-in',
     setupMissing: 'This instance has no account yet. Open the one-time setup link from the server log.',
     joinTitle: 'Welcome to Propario',
+    copyRecoveryKey: 'Copy key',
     joinSetup: 'Create the first account. It looks after this instance and invites others.',
     joinInvite: 'You were invited. Choose a name and create a passkey – no password needed.',
     joinNoGrant: 'This page needs an invitation link.',

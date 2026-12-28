@@ -1325,6 +1325,7 @@ export const de: Messages = {
     backToPasskey: 'Zurück zur Anmeldung mit Passkey',
     setupMissing: 'Diese Instanz hat noch kein Konto. Öffne den einmaligen Einrichtungslink aus dem Server-Log.',
     joinTitle: 'Willkommen bei Propario',
+    copyRecoveryKey: 'Schlüssel kopieren',
     joinSetup: 'Lege das erste Konto an. Es betreut diese Instanz und lädt andere ein.',
     joinInvite: 'Du wurdest eingeladen. Wähle einen Namen und erstelle einen Passkey – ganz ohne Passwort.',
     joinNoGrant: 'Diese Seite braucht einen Einladungslink.',

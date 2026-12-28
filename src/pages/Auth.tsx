@@ -52,7 +52,7 @@ export function RecoveryKeyNotice({ recoveryKey, text, onDone }: { recoveryKey: 
       </output>
       <div className="row">
         <button type="button" className="btn ghost" onClick={() => void navigator.clipboard?.writeText(recoveryKey)}>
-          {m.members.copy}
+          {m.auth.copyRecoveryKey}
         </button>
         <button type="button" className="btn primary" onClick={onDone} autoFocus>
           {m.auth.recoverySaved}
